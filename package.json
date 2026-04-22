@@ -1,0 +1,19 @@
+{
+  "name": "ko-fi-creator-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "worker"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "postinstall": "node scripts/patch-css-interop.js"
+  },
+  "overrides": {
+    "react-native-css-interop": "0.1.22"
+  }
+}
